@@ -25,5 +25,6 @@ This project is a Smart Super Shop Management System developed using 8086 Assemb
 3. Follow the on-screen menu.
 ## Author
 Farzana Akter
+
 Dept of CSE,Southeast University
 
